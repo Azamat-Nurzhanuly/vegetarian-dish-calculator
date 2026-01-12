@@ -1,0 +1,9 @@
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+ollama
+spacy==3.8.11
+langchain_mcp
+langchain_mcp_adapters<=0.1.14
+jq==1.10.0

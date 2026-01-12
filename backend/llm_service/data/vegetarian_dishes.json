@@ -1,0 +1,190 @@
+[
+  {
+    "name": "Margherita Pizza",
+    "description": "Classic Italian pizza topped with tomato sauce, fresh mozzarella cheese, basil leaves, and olive oil, baked until the crust is crisp and golden."
+  },
+  {
+    "name": "Vegetable Biryani",
+    "description": "Fragrant basmati rice cooked with mixed vegetables, aromatic spices, saffron, and herbs, traditionally served with yogurt raita."
+  },
+  {
+    "name": "Paneer Butter Masala",
+    "description": "Soft cubes of paneer cheese simmered in a rich and creamy tomato-based sauce flavored with butter, garam masala, and mild spices."
+  },
+  {
+    "name": "Falafel Wrap",
+    "description": "Crispy deep-fried chickpea patties wrapped in warm flatbread with lettuce, tomatoes, pickles, and tahini sauce."
+  },
+  {
+    "name": "Vegetable Pad Thai",
+    "description": "Stir-fried rice noodles tossed with tofu, bean sprouts, vegetables, peanuts, and a tangy tamarind-based sauce."
+  },
+  {
+    "name": "Spinach and Ricotta Lasagna",
+    "description": "Layers of pasta sheets filled with creamy ricotta cheese, sautéed spinach, tomato sauce, and melted mozzarella."
+  },
+  {
+    "name": "Mushroom Risotto",
+    "description": "Creamy Italian risotto cooked slowly with arborio rice, vegetable broth, sautéed mushrooms, parmesan cheese, and herbs."
+  },
+  {
+    "name": "Vegetarian Sushi Roll",
+    "description": "Sushi rice rolled with nori seaweed and filled with avocado, cucumber, carrots, and sesame seeds."
+  },
+  {
+    "name": "Grilled Vegetable Panini",
+    "description": "Toasted panini sandwich filled with grilled zucchini, bell peppers, eggplant, mozzarella cheese, and pesto sauce."
+  },
+  {
+    "name": "Chickpea and Spinach Curry",
+    "description": "Hearty curry made with chickpeas, spinach, tomatoes, onions, and warming Indian spices, served with rice or naan."
+  },
+  {
+    "name": "Caprese Salad",
+    "description": "Fresh salad made with ripe tomatoes, mozzarella cheese, basil leaves, olive oil, and balsamic glaze."
+  },
+  {
+    "name": "Vegetable Spring Rolls",
+    "description": "Crispy fried rolls stuffed with mixed vegetables, glass noodles, and aromatic seasonings, served with sweet chili sauce."
+  },
+  {
+    "name": "Stuffed Bell Peppers",
+    "description": "Bell peppers filled with a savory mixture of rice, vegetables, herbs, and cheese, baked until tender."
+  },
+  {
+    "name": "Eggplant Parmesan",
+    "description": "Breaded slices of eggplant layered with tomato sauce, mozzarella, and parmesan cheese, then baked until bubbly."
+  },
+  {
+    "name": "Vegetarian Ramen",
+    "description": "Japanese noodle soup with vegetable broth, tofu, mushrooms, corn, scallions, and noodles."
+  },
+  {
+    "name": "Quinoa Vegetable Bowl",
+    "description": "Nutritious bowl with fluffy quinoa, roasted vegetables, avocado, greens, and a light lemon tahini dressing."
+  },
+  {
+    "name": "Cheese and Spinach Quesadilla",
+    "description": "Grilled tortilla filled with melted cheese, sautéed spinach, onions, and mild spices."
+  },
+  {
+    "name": "Vegetable Moussaka",
+    "description": "Mediterranean baked dish layered with eggplant, potatoes, vegetables, tomato sauce, and creamy béchamel."
+  },
+  {
+    "name": "Tomato Basil Soup",
+    "description": "Smooth and comforting soup made from ripe tomatoes, fresh basil, garlic, and cream."
+  },
+  {
+    "name": "Vegetable Gyoza",
+    "description": "Pan-fried Japanese dumplings filled with finely chopped vegetables, served with soy dipping sauce."
+  },
+  {
+    "name": "Aloo Gobi",
+    "description": "Traditional Indian dish made with potatoes and cauliflower cooked in turmeric, cumin, coriander, and ginger."
+  },
+  {
+    "name": "Vegetarian Chili",
+    "description": "Hearty chili made with beans, tomatoes, bell peppers, onions, and spices, slow-cooked for deep flavor."
+  },
+  {
+    "name": "Greek Salad",
+    "description": "Fresh salad with tomatoes, cucumbers, olives, red onions, feta cheese, and oregano dressing."
+  },
+  {
+    "name": "Vegetable Samosa",
+    "description": "Crispy pastry filled with spiced potatoes, peas, and herbs, deep-fried until golden."
+  },
+  {
+    "name": "Tofu Stir Fry",
+    "description": "Stir-fried tofu with mixed vegetables in a savory soy-garlic sauce, served with rice or noodles."
+  },
+  {
+    "name": "Vegetable Paella",
+    "description": "Spanish rice dish cooked with saffron, vegetables, olive oil, and herbs."
+  },
+  {
+    "name": "Vegetarian Bibimbap",
+    "description": "Korean rice bowl topped with assorted vegetables, tofu, sesame oil, and spicy gochujang sauce."
+  },
+  {
+    "name": "Creamy Mushroom Pasta",
+    "description": "Pasta tossed in a creamy garlic mushroom sauce with parmesan cheese and herbs."
+  },
+  {
+    "name": "Vegetable Dumplings",
+    "description": "Steamed dumplings filled with seasoned vegetables, served with soy and chili dipping sauce."
+  },
+  {
+    "name": "Zucchini Noodles with Pesto",
+    "description": "Fresh zucchini spirals tossed with basil pesto, cherry tomatoes, and parmesan cheese."
+  },
+  {
+    "name": "Vegetable Tacos",
+    "description": "Soft tortillas filled with seasoned vegetables, beans, salsa, and cheese."
+  },
+  {
+    "name": "Vegetarian Pho",
+    "description": "Vietnamese noodle soup made with aromatic vegetable broth, rice noodles, tofu, and fresh herbs."
+  },
+  {
+    "name": "Broccoli and Cheese Bake",
+    "description": "Oven-baked dish of tender broccoli florets covered in a creamy cheese sauce."
+  },
+  {
+    "name": "Vegetable Shawarma Plate",
+    "description": "Spiced roasted vegetables served with rice, hummus, pita bread, and garlic sauce."
+  },
+  {
+    "name": "Pumpkin Soup",
+    "description": "Smooth and warming soup made from roasted pumpkin, cream, and mild spices."
+  },
+  {
+    "name": "Vegetarian Enchiladas",
+    "description": "Corn tortillas filled with vegetables and cheese, rolled and baked in enchilada sauce."
+  },
+  {
+    "name": "Roasted Vegetable Salad",
+    "description": "Seasonal vegetables roasted and tossed with greens, nuts, and vinaigrette."
+  },
+  {
+    "name": "Vegetable Udon Noodles",
+    "description": "Thick udon noodles stir-fried with vegetables in a savory soy-based sauce."
+  },
+  {
+    "name": "Vegetarian Stuffed Mushrooms",
+    "description": "Baked mushrooms filled with herbs, cheese, breadcrumbs, and garlic."
+  },
+  {
+    "name": "Vegetable Fried Rice",
+    "description": "Stir-fried rice with mixed vegetables, soy sauce, garlic, and sesame oil."
+  },
+  {
+    "name": "Vegetarian Burrito Bowl",
+    "description": "Rice bowl with beans, vegetables, salsa, cheese, and guacamole."
+  },
+  {
+    "name": "Vegetable Tempura",
+    "description": "Lightly battered and deep-fried seasonal vegetables served with dipping sauce."
+  },
+  {
+    "name": "Vegetarian Pita Pocket",
+    "description": "Warm pita bread stuffed with vegetables, hummus, greens, and yogurt sauce."
+  },
+  {
+    "name": "Cheese and Tomato Omelette",
+    "description": "Fluffy omelette filled with melted cheese and fresh tomatoes."
+  },
+  {
+    "name": "Vegetable Couscous",
+    "description": "Steamed couscous served with vegetables, chickpeas, and fragrant spices."
+  },
+  {
+    "name": "Vegetarian Frittata",
+    "description": "Baked Italian egg dish with vegetables, cheese, and herbs."
+  },
+  {
+    "name": "Vegetable Gnocchi",
+    "description": "Soft potato gnocchi tossed with sautéed vegetables and light tomato sauce."
+  }
+]

@@ -1,0 +1,124 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    volumes:
+      - ollama_data:/root/.ollama
+    networks:
+      - app_network
+
+  ollama-puller:
+    image: curlimages/curl:latest
+    container_name: ollama-puller
+    depends_on:
+      - ollama
+    networks:
+      - app_network
+    entrypoint: [ "/bin/sh", "-c" ]
+    command: |
+      "sleep 5;
+      curl -X POST http://ollama:11434/api/pull -d '{\"name\": \"all-minilm:l6-v2\"}';
+      curl -X POST http://ollama:11434/api/pull -d '{\"name\": \"qwen3:4b\"}';"
+
+  mcp_service:
+    build:
+      context: .
+      dockerfile: backend/mcp_service/Dockerfile
+    container_name: mcp_service
+    ports:
+      - "${PORT_MCP}:8000"
+    environment:
+      - PORT=${PORT_MCP_INNER}
+      - LANGCHAIN_TRACING_V2=${LANGCHAIN_TRACING_V2}
+      - LANGCHAIN_API_KEY=${LANGCHAIN_API_KEY}
+      - LANGCHAIN_PROJECT=${LANGCHAIN_PROJECT}
+      - LANGCHAIN_ENDPOINT=${LANGCHAIN_ENDPOINT}
+    networks:
+      - app_network
+
+  ocr_service:
+    build:
+      context: .
+      dockerfile: backend/ocr_service/Dockerfile
+    container_name: ocr_service
+    ports:
+      - "${PORT_OCR}:8000"
+    environment:
+      - OCR_IMAGE_EXTENSIONS=[".jpg",".jpeg",".png"]
+      - OCR_PDF_EXTENSIONS=[".pdf"]
+      - OCR_LANG=${OCR_LANG}
+      - OCR_PSM=${OCR_PSM}
+      - OCR_OEM=${OCR_OEM}
+      - OCR_DPI=${OCR_DPI}
+      - LANGCHAIN_TRACING_V2=${LANGCHAIN_TRACING_V2}
+      - LANGCHAIN_API_KEY=${LANGCHAIN_API_KEY}
+      - LANGCHAIN_PROJECT=${LANGCHAIN_PROJECT}
+      - LANGCHAIN_ENDPOINT=${LANGCHAIN_ENDPOINT}
+    networks:
+      - app_network
+
+  llm_service:
+    build:
+      context: .
+      dockerfile: backend/llm_service/Dockerfile
+    container_name: llm_service
+    ports:
+      - "${PORT_LLM}:8000"
+#    extra_hosts:
+#      - "host.docker.internal:host-gateway"
+    depends_on:
+      - ollama
+      - mcp_service
+    environment:
+      - OLLAMA_HOST=${OLLAMA_HOST}
+      - LLM_MODEL=${LLM_MODEL}
+      - EMBEDDING_MODEL=${EMBEDDING_MODEL}
+      - VEGETARIAN_DISHES_FILE_PATH=${VEGETARIAN_DISHES_FILE_PATH}
+      - VEGETARIAN_KEYWORDS=${VEGETARIAN_KEYWORDS}
+      - NON_VEGETARIAN_KEYWORDS=${NON_VEGETARIAN_KEYWORDS}
+      - KEYWORD_SEARCH_SCORE=${KEYWORD_SEARCH_SCORE}
+      - MCP_SERVER_URL=${MCP_SERVER_URL}
+      - LANGCHAIN_TRACING_V2=${LANGCHAIN_TRACING_V2}
+      - LANGCHAIN_API_KEY=${LANGCHAIN_API_KEY}
+      - LANGCHAIN_PROJECT=${LANGCHAIN_PROJECT}
+      - LANGCHAIN_ENDPOINT=${LANGCHAIN_ENDPOINT}
+    networks:
+      - app_network
+
+  gateway_service:
+    build:
+      context: .
+      dockerfile: backend/gateway_service/Dockerfile
+    container_name: gateway_service
+    depends_on:
+      - ocr_service
+      - llm_service
+    ports:
+      - "${PORT_GATEWAY}:8000"
+    environment:
+      - OCR_SERVICE_URL=${OCR_SERVICE_URL}
+      - LLM_SERVICE_URL=${LLM_SERVICE_URL}
+      - HTTP_TIMEOUT=${HTTP_TIMEOUT}
+      - LANGCHAIN_TRACING_V2=${LANGCHAIN_TRACING_V2}
+      - LANGCHAIN_API_KEY=${LANGCHAIN_API_KEY}
+      - LANGCHAIN_PROJECT=${LANGCHAIN_PROJECT}
+      - LANGCHAIN_ENDPOINT=${LANGCHAIN_ENDPOINT}
+    networks:
+      - app_network
+
+  web_app:
+    build: ./web_app
+    container_name: web_app
+    ports:
+      - "${PORT_WEB}:8501"
+    environment:
+      - API_URL=${GATEWAY_SERVICE_URL}
+    networks:
+      - app_network
+
+networks:
+  app_network:
+    driver: bridge
+
+volumes:
+  ollama_data:
