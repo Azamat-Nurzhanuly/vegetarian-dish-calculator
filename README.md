@@ -1,4 +1,4 @@
-# Vegetarian Dish Calculator
+# Vegetarian Dish Calculator (Not clean, for fun only)
 A comprehensive AI-powered system for analyzing food menus. This application uses OCR (Optical Character Recognition) to extract text from documents and Local LLMs (Ollama) to classify dishes based on vegetarian criteria.
 
 ## Project Structure
